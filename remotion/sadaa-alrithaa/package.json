@@ -1,0 +1,16 @@
+{
+  "name": "sadaa-alrithaa",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render src/index.ts SadaaAlrithaa out/SADAA-ALRITHAA-10S.mp4 --codec=h264 --audio-codec=aac --crf=16"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.549",
+    "@types/react": "^18.3.32",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.549",
+    "typescript": "^7.0.2"
+  }
+}
